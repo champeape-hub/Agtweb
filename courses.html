@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AGT Institute Courses — 70+ technical and professional courses in Rawalpindi. Computer, Electrical, Safety, Civil, Welding, Language and more.">
+<title>Courses — AGT Institute Rawalpindi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a href="tel:+923111444306">📞 +92 311 1444306</a>
+        <a href="mailto:info@agt.edu.pk">✉️ info@agt.edu.pk</a>
+        <a href="#">📍 55/1 AGT Plaza, Bank Road, Rawalpindi</a>
+      </div>
+      <div class="topbar-right">
+        <a href="https://www.facebook.com/agtInstituteofTechnicalandProfessionalEducation/" target="_blank">f</a>
+        <a href="https://wa.me/923111444306" target="_blank">💬</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<nav class="navbar solid" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-badge">AGT</div>
+      <div class="logo-info">
+        <span class="logo-name">AGT Institute</span>
+        <span class="logo-tagline">Technical & Professional Education</span>
+      </div>
+    </a>
+    <ul class="nav-menu">
+      <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+      <li class="nav-item">
+        <a href="about.html" class="nav-link">About
+          <svg viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
+        <div class="nav-dropdown">
+          <a href="about.html">About AGT Institute</a>
+          <a href="about.html#vision">Vision & Mission</a>
+          <a href="about.html#affiliations">Affiliations</a>
+          <a href="about.html#facts">Quick Facts</a>
+        </div>
+      </li>
+      <li class="nav-item"><a href="courses.html" class="nav-link active">Courses</a></li>
+      <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="contact.html" class="btn btn-gold btn-sm">Apply Now</a>
+    </div>
+    <button class="hamburger" id="hamburger" onclick="toggleMobileMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="about.html">About Us</a>
+  <a href="courses.html">All Courses</a>
+  <a href="contact.html">Contact</a>
+  <div class="mobile-cta">
+    <a href="contact.html" class="btn btn-gold">Apply Now</a>
+  </div>
+</div>
+
+<section class="page-hero">
+  <div class="page-hero-inner">
+    <div class="page-hero-breadcrumb">
+      <a href="index.html">Home</a><span>/</span><span>Courses</span>
+    </div>
+    <div class="sh-tag" style="margin-bottom:16px">70+ Programs Available</div>
+    <h1>Our Academic Courses</h1>
+    <p>Industry-aligned programs designed to build real skills and launch real careers across 10 major disciplines.</p>
+  </div>
+</section>
+
+<section class="courses-full">
+  <div class="container">
+
+    <!-- Filter bar -->
+    <div class="courses-filter">
+      <button class="filter-btn active" onclick="filterCourses('all')">All Courses</button>
+      <button class="filter-btn" onclick="filterCourses('computer')">💻 Computer</button>
+      <button class="filter-btn" onclick="filterCourses('accounting')">📊 Accounting</button>
+      <button class="filter-btn" onclick="filterCourses('english')">🗣️ English</button>
+      <button class="filter-btn" onclick="filterCourses('electrical')">⚡ Electrical</button>
+      <button class="filter-btn" onclick="filterCourses('safety')">🛡️ Safety</button>
+      <button class="filter-btn" onclick="filterCourses('civil')">🏗️ Civil</button>
+      <button class="filter-btn" onclick="filterCourses('mobile')">📱 Mobile</button>
+      <button class="filter-btn" onclick="filterCourses('welding')">🔧 Welding</button>
+      <button class="filter-btn" onclick="filterCourses('refrigeration')">❄️ HVAC</button>
+      <button class="filter-btn" onclick="filterCourses('security')">🔒 Security</button>
+    </div>
+
+    <!-- Computer Courses -->
+    <div class="course-category" id="computer" data-cat="computer">
+      <div class="cat-header">
+        <span class="cat-icon">💻</span>
+        <h2>Computer Courses</h2>
+        <span class="cat-count">11 Programs</span>
+      </div>
+      <div class="course-list">
+        <div class="course-item"><span class="course-item-name">Certificate in IT Advance Course (CIT) | Computer Operator</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">Computer Hardware and Networking Course</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">UX/UI Designing Course</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">Web Designing Course</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">Web & Software Development (PHP, Laravel, MySQL)</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">Video Editing Course</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">Digital Marketing Course</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">Professional Graphic Designing (Level 1 + 2)</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">Shorthand Course</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">Full Stack Python Programming Course</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">3D Modeling and Animations Course</span><span class="course-item-arr">→</span></div>
+      </div>
+    </div>
+
+    <!-- Computerized Accounting -->
+    <div class="course-category" id="accounting" data-cat="accounting">
+      <div class="cat-header">
+        <span class="cat-icon">📊</span>
+        <h2>Computerized Accounting Courses</h2>
+        <span class="cat-count">2 Programs</span>
+      </div>
+      <div class="course-list">
+        <div class="course-item"><span class="course-item-name">Peachtree (Sage 50) Computerized Accounting Course</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">QuickBooks Computerized Accounting Course</span><span class="course-item-arr">→</span></div>
+      </div>
+    </div>
+
+    <!-- English Language -->
+    <div class="course-category" id="english" data-cat="english">
+      <div class="cat-header">
+        <span class="cat-icon">🗣️</span>
+        <h2>English Language Courses</h2>
+        <span class="cat-count">3 Programs</span>
+      </div>
+      <div class="course-list">
+        <div class="course-item"><span class="course-item-name">Spoken English Language Course (Level 2)</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">IELTS Preparation Course</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">Spouse Visa Language Courses (A1 / A2 / B1 / B2)</span><span class="course-item-arr">→</span></div>
+      </div>
+    </div>
+
+    <!-- Electrical Technology -->
+    <div class="course-category" id="electrical" data-cat="electrical">
+      <div class="cat-header">
+        <span class="cat-icon">⚡</span>
+        <h2>Electrical Technology Courses</h2>
+        <span class="cat-count">2 Programs</span>
+      </div>
+      <div class="course-list">
+        <div class="course-item"><span class="course-item-name">Building Electrician Course</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">Industrial Electrician Course</span><span class="course-item-arr">→</span></div>
+      </div>
+    </div>
+
+    <!-- Mobile Repairing -->
+    <div class="course-category" id="mobile" data-cat="mobile">
+      <div class="cat-header">
+        <span class="cat-icon">📱</span>
+        <h2>Mobile Phone Repairing Courses</h2>
+        <span class="cat-count">2 Programs</span>
+      </div>
+      <div class="course-list">
+        <div class="course-item"><span class="course-item-name">Professional Mobile Hardware Specialist (Level 3/4) — IC Rebaling</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">Mobile Phone Software Professional Course</span><span class="course-item-arr">→</span></div>
+      </div>
+    </div>
+
+    <!-- Refrigeration -->
+    <div class="course-category" id="refrigeration" data-cat="refrigeration">
+      <div class="cat-header">
+        <span class="cat-icon">❄️</span>
+        <h2>Refrigeration & HVAC Courses</h2>
+        <span class="cat-count">2 Programs</span>
+      </div>
+      <div class="course-list">
+        <div class="course-item"><span class="course-item-name">Refrigeration and Air Conditioning Course (Domestic & Commercial)</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">Heating & Ventilating Air Conditioning (HVACR)</span><span class="course-item-arr">→</span></div>
+      </div>
+    </div>
+
+    <!-- Health & Safety -->
+    <div class="course-category" id="safety" data-cat="safety">
+      <div class="cat-header">
+        <span class="cat-icon">🛡️</span>
+        <h2>Health & Safety Courses</h2>
+        <span class="cat-count">6 Programs</span>
+      </div>
+      <div class="course-list">
+        <div class="course-item"><span class="course-item-name">IOSH Managing Safely Course</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">OSHA 48 Hours Course</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">Safety Officer (HSE) Course</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">Fire Fighting Course</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">First Aid Course</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">OSHA 30 Hours Course</span><span class="course-item-arr">→</span></div>
+      </div>
+    </div>
+
+    <!-- Civil Technology -->
+    <div class="course-category" id="civil" data-cat="civil">
+      <div class="cat-header">
+        <span class="cat-icon">🏗️</span>
+        <h2>Civil Technology Courses</h2>
+        <span class="cat-count">6 Programs</span>
+      </div>
+      <div class="course-list">
+        <div class="course-item"><span class="course-item-name">Civil Surveyor Course (One Year Diploma)</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">Quantity Surveyor Course</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">Revit Architectural Course</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">AutoCAD Civil 2D & 3D Course</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">3D Studio Max Course</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">Plumbing & Sanitary Installation Course</span><span class="course-item-arr">→</span></div>
+      </div>
+    </div>
+
+    <!-- Security & Surveillance -->
+    <div class="course-category" id="security" data-cat="security">
+      <div class="cat-header">
+        <span class="cat-icon">🔒</span>
+        <h2>Security & Surveillance Courses</h2>
+        <span class="cat-count">3 Programs</span>
+      </div>
+      <div class="course-list">
+        <div class="course-item"><span class="course-item-name">CCTV + Biometric + Intercom Installation Course</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">Security Officer Course</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">CCTV Installation & Maintenance Course</span><span class="course-item-arr">→</span></div>
+      </div>
+    </div>
+
+    <!-- Welding -->
+    <div class="course-category" id="welding" data-cat="welding">
+      <div class="cat-header">
+        <span class="cat-icon">🔧</span>
+        <h2>Welding Courses</h2>
+        <span class="cat-count">4 Programs</span>
+      </div>
+      <div class="course-list">
+        <div class="course-item"><span class="course-item-name">TIG Argon Welding 6G (GTAW) Course</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">Multi Welding 6G (SMAW + GTAW) Course</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">ARC Welding 6G (SMAW) Course</span><span class="course-item-arr">→</span></div>
+        <div class="course-item"><span class="course-item-name">Flux-Cored Arc Welding (FCAW) Course</span><span class="course-item-arr">→</span></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-inner">
+      <div class="cta-text">
+        <h2>Found Your Course?</h2>
+        <p>New batches start every month. Contact us today to check availability and reserve your seat before it fills up.</p>
+      </div>
+      <div class="cta-btns">
+        <a href="contact.html" class="btn btn-navy btn-lg">Enroll Now →</a>
+        <a href="tel:+923111444306" class="btn btn-outline-dark btn-lg" style="border-color:rgba(11,22,40,0.3)">📞 +92 311 1444306</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="logo-badge">AGT</div>
+          <div class="logo-info">
+            <span class="logo-name">AGT Institute</span>
+            <span class="logo-tagline">Technical & Professional Education</span>
+          </div>
+        </div>
+        <p>Empowering Pakistan's workforce through practical, industry-aligned technical education since 2005.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/agtInstituteofTechnicalandProfessionalEducation/" target="_blank" class="fsocial-link">f</a>
+          <a href="https://wa.me/923111444306" target="_blank" class="fsocial-link">💬</a>
+          <a href="mailto:info@agt.edu.pk" class="fsocial-link">✉</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About AGT</a></li>
+          <li><a href="courses.html">All Courses</a></li>
+          <li><a href="contact.html">Apply Online</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Top Courses</h4>
+        <ul>
+          <li><a href="#computer">Web Development</a></li>
+          <li><a href="#safety">Safety Officer HSE</a></li>
+          <li><a href="#civil">AutoCAD Civil</a></li>
+          <li><a href="#english">IELTS</a></li>
+          <li><a href="#welding">TIG Welding 6G</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <ul class="footer-contact">
+          <li><span>📍</span><span>55/1, AGT Plaza, Bank Road, Rawalpindi</span></li>
+          <li><span>📞</span><span>+92 311 1444306</span></li>
+          <li><span>✉️</span><span>info@agt.edu.pk</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 AGT Institute of Technical & Professional Education. All Rights Reserved.</p>
+      <p>Affiliated with NAVTTC | PBTE | TEVTA</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

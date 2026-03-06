@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AGT Institute of Technical & Professional Education — Rawalpindi's premier institute offering 70+ courses in IT, Civil, Electrical, Safety, Welding and more.">
+<title>AGT Institute — Technical & Professional Education | Rawalpindi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ══════════════ TOPBAR ══════════════ -->
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a href="tel:+923111444306">📞 +92 311 1444306</a>
+        <a href="mailto:info@agt.edu.pk">✉️ info@agt.edu.pk</a>
+        <a href="#">📍 55/1 AGT Plaza, Bank Road, Rawalpindi</a>
+      </div>
+      <div class="topbar-right">
+        <a href="https://www.facebook.com/agtInstituteofTechnicalandProfessionalEducation/" target="_blank" title="Facebook">f</a>
+        <a href="https://twitter.com/Agtinstiute" target="_blank" title="Twitter">𝕏</a>
+        <a href="https://wa.me/923111444306" target="_blank" title="WhatsApp">💬</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ NAVBAR ══════════════ -->
+<nav class="navbar transparent" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-badge">AGT</div>
+      <div class="logo-info">
+        <span class="logo-name">AGT Institute</span>
+        <span class="logo-tagline">Technical & Professional Education</span>
+      </div>
+    </a>
+
+    <ul class="nav-menu">
+      <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+      <li class="nav-item">
+        <a href="about.html" class="nav-link">About
+          <svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
+        <div class="nav-dropdown">
+          <a href="about.html">About AGT Institute</a>
+          <a href="about.html#vision">Vision & Mission</a>
+          <a href="about.html#affiliations">Affiliations & Recognitions</a>
+          <a href="about.html#facts">Quick Facts</a>
+          <a href="about.html#ceo">President & CEO</a>
+        </div>
+      </li>
+      <li class="nav-item">
+        <a href="courses.html" class="nav-link">Courses
+          <svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
+        <div class="mega-dropdown">
+          <a href="courses.html#computer" class="mega-item"><span class="mega-item-icon">💻</span>Computer Courses</a>
+          <a href="courses.html#accounting" class="mega-item"><span class="mega-item-icon">📊</span>Computerized Accounting</a>
+          <a href="courses.html#english" class="mega-item"><span class="mega-item-icon">🗣️</span>English Language</a>
+          <a href="courses.html#electrical" class="mega-item"><span class="mega-item-icon">⚡</span>Electrical Technology</a>
+          <a href="courses.html#mobile" class="mega-item"><span class="mega-item-icon">📱</span>Mobile Repairing</a>
+          <a href="courses.html#refrigeration" class="mega-item"><span class="mega-item-icon">❄️</span>Refrigeration & HVAC</a>
+          <a href="courses.html#safety" class="mega-item"><span class="mega-item-icon">🛡️</span>Health & Safety</a>
+          <a href="courses.html#civil" class="mega-item"><span class="mega-item-icon">🏗️</span>Civil Technology</a>
+          <a href="courses.html#security" class="mega-item"><span class="mega-item-icon">🔒</span>Security & Surveillance</a>
+          <a href="courses.html#welding" class="mega-item"><span class="mega-item-icon">🔧</span>Welding Courses</a>
+        </div>
+      </li>
+      <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <div class="nav-tel">📞 <span>+92 311 1444306</span></div>
+      <a href="contact.html" class="btn btn-gold btn-sm">Apply Now</a>
+    </div>
+
+    <button class="hamburger" id="hamburger" onclick="toggleMobileMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-section">
+    <div class="mobile-menu-title">Navigation</div>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="courses.html">All Courses</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <div class="mobile-menu-section">
+    <div class="mobile-menu-title">Popular Courses</div>
+    <a href="courses.html#computer">💻 Computer Courses</a>
+    <a href="courses.html#safety">🛡️ Health & Safety</a>
+    <a href="courses.html#civil">🏗️ Civil Technology</a>
+    <a href="courses.html#english">🗣️ English Language</a>
+    <a href="courses.html#welding">🔧 Welding Courses</a>
+  </div>
+  <div class="mobile-cta">
+    <a href="contact.html" class="btn btn-gold">Apply Now</a>
+    <a href="tel:+923111444306" class="btn btn-outline">Call Us</a>
+  </div>
+</div>
+
+<!-- ══════════════ HERO ══════════════ -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-orb-1"></div>
+  <div class="hero-orb-2"></div>
+
+  <div class="hero-container">
+    <!-- Left -->
+    <div class="hero-left">
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        Rawalpindi's Premier Technical Institute Since 2005
+      </div>
+      <h1 class="hero-title">
+        Unlock Your<br>
+        <em>Potential</em> With<br>
+        AGT Institute
+      </h1>
+      <p class="hero-desc">
+        Two decades of excellence in technical & professional education. 45,000+ graduates. Real skills. Real careers. Real transformation — right here in Rawalpindi.
+      </p>
+      <div class="hero-btns">
+        <a href="courses.html" class="btn btn-gold btn-lg">Explore Courses →</a>
+        <a href="contact.html" class="btn btn-outline btn-lg">Apply Now</a>
+      </div>
+      <div class="hero-stats">
+        <div class="h-stat">
+          <div class="h-stat-num" data-count="45000" data-suffix="+">0</div>
+          <div class="h-stat-label">Students Trained</div>
+        </div>
+        <div class="h-stat-div"></div>
+        <div class="h-stat">
+          <div class="h-stat-num" data-count="70" data-suffix="+">0</div>
+          <div class="h-stat-label">Courses Offered</div>
+        </div>
+        <div class="h-stat-div"></div>
+        <div class="h-stat">
+          <div class="h-stat-num" data-count="1000" data-suffix="+">0</div>
+          <div class="h-stat-label">Overseas Graduates</div>
+        </div>
+        <div class="h-stat-div"></div>
+        <div class="h-stat">
+          <div class="h-stat-num" data-count="20" data-suffix="+">0</div>
+          <div class="h-stat-label">Years of Excellence</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right -->
+    <div class="hero-right">
+      <a href="courses.html#computer" class="hero-card">
+        <img src="https://www.agt.edu.pk/assets/images/trade1.png"
+             onerror="this.style.display='none'"
+             class="hero-card-img" alt="Computer Courses">
+        <div class="hero-card-overlay">
+          <span class="hero-card-title">💻 Computer Courses</span>
+          <span class="hero-card-count">11 Programs</span>
+        </div>
+      </a>
+      <div class="hero-card-sm">
+        <a href="courses.html#safety" class="hero-card">
+          <img src="https://www.agt.edu.pk/assets/images/trade2.png"
+               onerror="this.style.display='none'"
+               class="hero-card-img" alt="Safety">
+          <div class="hero-card-overlay">
+            <span class="hero-card-title">🛡️ Health & Safety</span>
+            <span class="hero-card-count">6 Programs</span>
+          </div>
+        </a>
+        <a href="courses.html#civil" class="hero-card">
+          <img src="https://www.agt.edu.pk/assets/images/trade3.png"
+               onerror="this.style.display='none'"
+               class="hero-card-img" alt="Civil">
+          <div class="hero-card-overlay">
+            <span class="hero-card-title">🏗️ Civil Technology</span>
+            <span class="hero-card-count">6 Programs</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ MARQUEE ══════════════ -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span>Web Development</span>
+    <span>Digital Marketing</span>
+    <span>AutoCAD Civil 2D &amp; 3D</span>
+    <span>IELTS Preparation</span>
+    <span>Safety Officer HSE</span>
+    <span>Mobile Phone Repairing</span>
+    <span>Graphic Designing</span>
+    <span>Python Programming</span>
+    <span>QuickBooks Accounting</span>
+    <span>Civil Surveyor</span>
+    <span>TIG Welding 6G</span>
+    <span>HVAC Refrigeration</span>
+    <span>CCTV Surveillance</span>
+    <span>Web Development</span>
+    <span>Digital Marketing</span>
+    <span>AutoCAD Civil 2D &amp; 3D</span>
+    <span>IELTS Preparation</span>
+    <span>Safety Officer HSE</span>
+    <span>Mobile Phone Repairing</span>
+    <span>Graphic Designing</span>
+    <span>Python Programming</span>
+    <span>QuickBooks Accounting</span>
+    <span>Civil Surveyor</span>
+    <span>TIG Welding 6G</span>
+    <span>HVAC Refrigeration</span>
+    <span>CCTV Surveillance</span>
+  </div>
+</div>
+
+<!-- ══════════════ WHY AGT ══════════════ -->
+<section class="why-section section">
+  <div class="container">
+    <div class="sh">
+      <div class="sh-tag">Why Choose AGT</div>
+      <h2>Education Built for the Real World</h2>
+      <p>We bridge the gap between theory and industry — producing graduates who are job-ready from day one with certifications that matter globally.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card" data-aos data-delay="0">
+        <div class="why-icon-wrap">🎓</div>
+        <h3>Certified & Recognized Programs</h3>
+        <p>Affiliated with NAVTTC, PBTE, TEVTA, IOSH, and OSHA — your certificate carries real weight locally and internationally.</p>
+      </div>
+      <div class="why-card" data-aos data-delay="80">
+        <div class="why-icon-wrap">🏭</div>
+        <h3>Industry-Expert Faculty</h3>
+        <p>Every instructor is personally vetted by our CEO and must demonstrate overseas experience with a renowned foreign company.</p>
+      </div>
+      <div class="why-card" data-aos data-delay="160">
+        <div class="why-icon-wrap">🌍</div>
+        <h3>Global Career Opportunities</h3>
+        <p>1,000+ graduates are currently working in Gulf countries and Europe. We prepare you for local and international markets.</p>
+      </div>
+      <div class="why-card" data-aos data-delay="0">
+        <div class="why-icon-wrap">💼</div>
+        <h3>Job Placement Support</h3>
+        <p>Our dedicated placement network connects graduates with top employers across Pakistan and the Gulf region.</p>
+      </div>
+      <div class="why-card" data-aos data-delay="80">
+        <div class="why-icon-wrap">📅</div>
+        <h3>Flexible Batch Timings</h3>
+        <p>Morning, evening, and weekend batches available. Learn at your pace without disrupting your current commitments.</p>
+      </div>
+      <div class="why-card" data-aos data-delay="160">
+        <div class="why-icon-wrap">🔬</div>
+        <h3>State-of-the-Art Labs</h3>
+        <p>Fully equipped labs and workshops for hands-on practical training — because theory alone doesn't build careers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ COURSES ══════════════ -->
+<section class="courses-section section">
+  <div class="container">
+    <div class="sh">
+      <div class="sh-tag">Our Programs</div>
+      <h2>Find Your Path</h2>
+      <p>70+ programs across 10 major disciplines — from technology to trades, from language to safety certifications.</p>
+    </div>
+    <div class="courses-grid">
+      <a href="courses.html#computer" class="course-card" data-aos data-delay="0">
+        <img src="https://www.agt.edu.pk/galleries/gallery/computer-courses/thumbs/1.jpg" onerror="this.style.display='none'" class="course-card-img" alt="Computer">
+        <div class="course-card-overlay"></div>
+        <div class="course-card-body">
+          <span class="course-card-emoji">💻</span>
+          <div class="course-card-name">Computer Courses</div>
+          <div class="course-card-desc">Web Dev, Python, UI/UX, Graphic Design, Digital Marketing & more</div>
+          <div class="course-card-foot">
+            <span class="course-card-count">11 Programs</span>
+            <span class="course-card-arrow">→</span>
+          </div>
+        </div>
+      </a>
+      <a href="courses.html#accounting" class="course-card" data-aos data-delay="60">
+        <img src="https://www.agt.edu.pk/galleries/gallery/computerized-accounting-courses/thumbs/1.jpg" onerror="this.style.display='none'" class="course-card-img" alt="Accounting">
+        <div class="course-card-overlay"></div>
+        <div class="course-card-body">
+          <span class="course-card-emoji">📊</span>
+          <div class="course-card-name">Computerized Accounting</div>
+          <div class="course-card-desc">QuickBooks, Peachtree & professional accounting software</div>
+          <div class="course-card-foot">
+            <span class="course-card-count">2 Programs</span>
+            <span class="course-card-arrow">→</span>
+          </div>
+        </div>
+      </a>
+      <a href="courses.html#english" class="course-card" data-aos data-delay="120">
+        <img src="https://www.agt.edu.pk/galleries/gallery/english-language-courses/thumbs/1.jpg" onerror="this.style.display='none'" class="course-card-img" alt="English">
+        <div class="course-card-overlay"></div>
+        <div class="course-card-body">
+          <span class="course-card-emoji">🗣️</span>
+          <div class="course-card-name">English Language</div>
+          <div class="course-card-desc">Spoken English, IELTS, Spouse Visa Language Courses (A1–B2)</div>
+          <div class="course-card-foot">
+            <span class="course-card-count">3 Programs</span>
+            <span class="course-card-arrow">→</span>
+          </div>
+        </div>
+      </a>
+      <a href="courses.html#electrical" class="course-card" data-aos data-delay="0">
+        <img src="https://www.agt.edu.pk/galleries/gallery/electrician-courses/thumbs/1.jpg" onerror="this.style.display='none'" class="course-card-img" alt="Electrical">
+        <div class="course-card-overlay"></div>
+        <div class="course-card-body">
+          <span class="course-card-emoji">⚡</span>
+          <div class="course-card-name">Electrical Technology</div>
+          <div class="course-card-desc">Building & Industrial Electrician certification programs</div>
+          <div class="course-card-foot">
+            <span class="course-card-count">2 Programs</span>
+            <span class="course-card-arrow">→</span>
+          </div>
+        </div>
+      </a>
+      <a href="courses.html#safety" class="course-card" data-aos data-delay="60">
+        <img src="https://www.agt.edu.pk/galleries/gallery/health-safety-security-courses/thumbs/1.jpg" onerror="this.style.display='none'" class="course-card-img" alt="Safety">
+        <div class="course-card-overlay"></div>
+        <div class="course-card-body">
+          <span class="course-card-emoji">🛡️</span>
+          <div class="course-card-name">Health & Safety</div>
+          <div class="course-card-desc">IOSH, OSHA 30/48 hrs, Fire Fighting, First Aid & HSE Officer</div>
+          <div class="course-card-foot">
+            <span class="course-card-count">6 Programs</span>
+            <span class="course-card-arrow">→</span>
+          </div>
+        </div>
+      </a>
+      <a href="courses.html#civil" class="course-card" data-aos data-delay="120">
+        <img src="https://www.agt.edu.pk/galleries/gallery/civil-courses/thumbs/1.jpg" onerror="this.style.display='none'" class="course-card-img" alt="Civil">
+        <div class="course-card-overlay"></div>
+        <div class="course-card-body">
+          <span class="course-card-emoji">🏗️</span>
+          <div class="course-card-name">Civil Technology</div>
+          <div class="course-card-desc">AutoCAD, Revit, Civil Surveyor, Quantity Surveyor & more</div>
+          <div class="course-card-foot">
+            <span class="course-card-count">6 Programs</span>
+            <span class="course-card-arrow">→</span>
+          </div>
+        </div>
+      </a>
+      <a href="courses.html#mobile" class="course-card" data-aos data-delay="0">
+        <img src="https://www.agt.edu.pk/galleries/gallery/mobile-phone-courses/thumbs/1.jpg" onerror="this.style.display='none'" class="course-card-img" alt="Mobile">
+        <div class="course-card-overlay"></div>
+        <div class="course-card-body">
+          <span class="course-card-emoji">📱</span>
+          <div class="course-card-name">Mobile Phone Repairing</div>
+          <div class="course-card-desc">Hardware Specialist Level 3/4 & Software Professional Course</div>
+          <div class="course-card-foot">
+            <span class="course-card-count">2 Programs</span>
+            <span class="course-card-arrow">→</span>
+          </div>
+        </div>
+      </a>
+      <a href="courses.html#welding" class="course-card" data-aos data-delay="60">
+        <img src="https://www.agt.edu.pk/galleries/gallery/welding-courses/thumbs/1.jpg" onerror="this.style.display='none'" class="course-card-img" alt="Welding">
+        <div class="course-card-overlay"></div>
+        <div class="course-card-body">
+          <span class="course-card-emoji">🔧</span>
+          <div class="course-card-name">Welding Courses</div>
+          <div class="course-card-desc">TIG Argon, ARC, Multi-Welding, FCAW — 6G international certification</div>
+          <div class="course-card-foot">
+            <span class="course-card-count">4 Programs</span>
+            <span class="course-card-arrow">→</span>
+          </div>
+        </div>
+      </a>
+      <a href="courses.html#refrigeration" class="course-card" data-aos data-delay="120">
+        <img src="https://www.agt.edu.pk/galleries/gallery/refrigeration-courses/thumbs/1.jpg" onerror="this.style.display='none'" class="course-card-img" alt="HVAC">
+        <div class="course-card-overlay"></div>
+        <div class="course-card-body">
+          <span class="course-card-emoji">❄️</span>
+          <div class="course-card-name">Refrigeration & HVAC</div>
+          <div class="course-card-desc">AC, refrigeration, heating & ventilation systems (HVACR)</div>
+          <div class="course-card-foot">
+            <span class="course-card-count">2 Programs</span>
+            <span class="course-card-arrow">→</span>
+          </div>
+        </div>
+      </a>
+    </div>
+    <div class="courses-cta">
+      <a href="courses.html" class="btn btn-navy btn-lg">View All 70+ Courses →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ SUCCESS STORIES ══════════════ -->
+<section class="success-section section">
+  <div class="container">
+    <div class="sh sh-light">
+      <div class="sh-tag">Proven Track Record</div>
+      <h2>AGT Success by Numbers</h2>
+      <p>Two decades of transforming lives through practical, industry-focused technical education.</p>
+    </div>
+    <div class="success-grid">
+      <div class="success-card" data-aos>
+        <div class="success-num" data-count="4000" data-suffix="+">0</div>
+        <div class="success-name">IT-Advance Graduates</div>
+        <div class="success-desc">Working in top government & private organizations across Pakistan</div>
+      </div>
+      <div class="success-card" data-aos data-delay="80">
+        <div class="success-num" data-count="3000" data-suffix="+">0</div>
+        <div class="success-name">Mobile Phone Experts</div>
+        <div class="success-desc">Running successful repair businesses and employed in leading companies</div>
+      </div>
+      <div class="success-card" data-aos data-delay="160">
+        <div class="success-num" data-count="1500" data-suffix="+">0</div>
+        <div class="success-name">Civil Survey Engineers</div>
+        <div class="success-desc">Employed in government and private construction companies nationwide</div>
+      </div>
+      <div class="success-card" data-aos data-delay="240">
+        <div class="success-num" data-count="1200" data-suffix="+">0</div>
+        <div class="success-name">AutoCAD Professionals</div>
+        <div class="success-desc">Designing infrastructure for Pakistan's growth and development</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ ABOUT STRIP ══════════════ -->
+<section class="about-strip section">
+  <div class="container">
+    <div class="about-strip-grid">
+      <div class="about-visual" data-aos="fade-right">
+        <div class="about-img-placeholder">
+          <span>AGT</span>
+        </div>
+        <div class="about-float">
+          <div class="about-float-num">2005</div>
+          <div class="about-float-label">ESTABLISHED</div>
+        </div>
+      </div>
+      <div class="about-text" data-aos="fade-left">
+        <div class="sh-tag">About AGT Institute</div>
+        <h2>Pakistan's Leading Technical Education Institution</h2>
+        <p>Located in Rawalpindi, AGT Institute of Technical and Professional Education has been at the forefront of vocational education since 2005. What started with a single Mobile Hardware Repairing course has grown into one of Pakistan's most trusted technical institutions offering 70+ programs.</p>
+        <p>Founded and led by CEO Mr. Malik Faisal Arfat, AGT is renowned for its superior faculty — every instructor is personally interviewed by the CEO and must demonstrate overseas experience with a renowned foreign company. This is why more than 45,000 students have earned their certifications with us.</p>
+        <div class="about-checks">
+          <div class="about-check">NAVTTC Certified</div>
+          <div class="about-check">PBTE Affiliated</div>
+          <div class="about-check">IOSH Recognized</div>
+          <div class="about-check">OSHA Accredited</div>
+          <div class="about-check">State-of-art Labs</div>
+          <div class="about-check">Job Placement</div>
+        </div>
+        <div style="margin-top:32px; display:flex; gap:14px; flex-wrap:wrap;">
+          <a href="about.html" class="btn btn-navy">Learn More About Us</a>
+          <a href="contact.html" class="btn btn-outline-dark">Apply Now →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ PARTNERS ══════════════ -->
+<section class="partners-section">
+  <div class="container">
+    <div class="partners-title">Our Technical Partners & Affiliations</div>
+    <div class="partners-row">
+      <div class="partner-logo">NAVTTC</div>
+      <div class="partner-logo">PBTE</div>
+      <div class="partner-logo">TEVTA</div>
+      <div class="partner-logo">IOSH</div>
+      <div class="partner-logo">OSHA</div>
+      <div class="partner-logo">IELTS</div>
+      <div class="partner-logo">ISO</div>
+      <div class="partner-logo">TTS</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ TESTIMONIALS ══════════════ -->
+<section class="testimonials-section section">
+  <div class="container">
+    <div class="sh sh-light">
+      <div class="sh-tag">Student Success Stories</div>
+      <h2>What Our Graduates Say</h2>
+      <p>Over 45,000 students have transformed their careers through AGT Institute. Here are their stories.</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="tcard" data-aos>
+        <div class="tcard-stars">★★★★★</div>
+        <p class="tcard-text">"AGT gave me the technical skills and confidence I needed. Within 2 months of completing my Web Development course, I landed a job at a software house in Islamabad. The instructors had real industry experience — not just theory."</p>
+        <div class="tcard-author">
+          <div class="tcard-avatar">AK</div>
+          <div>
+            <div class="tcard-name">Ahmed Khan</div>
+            <div class="tcard-role">Web Developer — Islamabad</div>
+          </div>
+        </div>
+      </div>
+      <div class="tcard" data-aos data-delay="80">
+        <div class="tcard-stars">★★★★★</div>
+        <p class="tcard-text">"The OSHA certification from AGT opened doors for me in Saudi Arabia. The course was practical, internationally recognized, and the best investment I ever made. I now work as a Safety Officer in Riyadh."</p>
+        <div class="tcard-author">
+          <div class="tcard-avatar">MR</div>
+          <div>
+            <div class="tcard-name">Muhammad Riaz</div>
+            <div class="tcard-role">Safety Officer — Saudi Arabia</div>
+          </div>
+        </div>
+      </div>
+      <div class="tcard" data-aos data-delay="160">
+        <div class="tcard-stars">★★★★★</div>
+        <p class="tcard-text">"I completed AutoCAD Civil here and now work in a government construction company. AGT trained more than 1,200 students like me in AutoCAD — people trust AGT for their children's futures for a reason."</p>
+        <div class="tcard-author">
+          <div class="tcard-avatar">ZA</div>
+          <div>
+            <div class="tcard-name">Zubair Ahmed</div>
+            <div class="tcard-role">Civil Engineer — Rawalpindi</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ CTA ══════════════ -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-inner">
+      <div class="cta-text">
+        <h2>Ready to Transform Your Career?</h2>
+        <p>Join 45,000+ graduates who built their futures at AGT Institute. New batches start every month — reserve your seat today.</p>
+      </div>
+      <div class="cta-btns">
+        <a href="contact.html" class="btn btn-navy btn-lg">Apply Now →</a>
+        <a href="tel:+923111444306" class="btn btn-outline-dark btn-lg" style="border-color:rgba(11,22,40,0.3)">📞 Call Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="logo-badge">AGT</div>
+          <div class="logo-info">
+            <span class="logo-name">AGT Institute</span>
+            <span class="logo-tagline">Technical & Professional Education</span>
+          </div>
+        </div>
+        <p>Empowering Pakistan's workforce through practical, industry-aligned technical education since 2005. Affiliated with NAVTTC, PBTE, TEVTA and international bodies.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/agtInstituteofTechnicalandProfessionalEducation/" target="_blank" class="fsocial-link" title="Facebook">f</a>
+          <a href="https://twitter.com/Agtinstiute" target="_blank" class="fsocial-link" title="Twitter">𝕏</a>
+          <a href="https://wa.me/923111444306" target="_blank" class="fsocial-link" title="WhatsApp">💬</a>
+          <a href="mailto:info@agt.edu.pk" class="fsocial-link" title="Email">✉</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About AGT</a></li>
+          <li><a href="courses.html">All Courses</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="contact.html">Apply Online</a></li>
+          <li><a href="about.html#affiliations">Affiliations</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Popular Courses</h4>
+        <ul>
+          <li><a href="courses.html#computer">Web Development</a></li>
+          <li><a href="courses.html#computer">Digital Marketing</a></li>
+          <li><a href="courses.html#english">IELTS Preparation</a></li>
+          <li><a href="courses.html#safety">Safety Officer HSE</a></li>
+          <li><a href="courses.html#civil">AutoCAD 2D & 3D</a></li>
+          <li><a href="courses.html#welding">TIG Welding 6G</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <ul class="footer-contact">
+          <li><span>📍</span><span>55/1, AGT Plaza, 1st Floor, Bank Road, Rawalpindi, Pakistan</span></li>
+          <li><span>📞</span><span>+92 311 1444306</span></li>
+          <li><span>✉️</span><span>info@agt.edu.pk</span></li>
+          <li><span>🌐</span><span>www.agt.edu.pk</span></li>
+          <li><span>🕐</span><span>Mon–Sat: 9 AM – 7 PM</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 AGT Institute of Technical & Professional Education. All Rights Reserved.</p>
+      <p>Affiliated with NAVTTC | PBTE | TEVTA | IOSH | OSHA</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
